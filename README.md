@@ -3,7 +3,7 @@ This is Kenshoo's Python Style Guide. Using this style guide we hope to acheive 
 
 1. Humbly share our knowledge & expeience with the world (and some of our pain too).
 1. Assist novice/intermediate developers.
-1. Generate healthy discussion which will benefit all.
+   
 1. Admit and accept we may be wrong and change per the community's comments.
 
 We **DO NOT** wish the following:
